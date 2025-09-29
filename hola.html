@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>HOLA ALICE(no se si se escribe asi:( )</title>
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>
+                <span class="header-flower">🌼</span>
+                ES MI FORMA DE PRESENTARME JEJEJE
+                <span class="header-flower">🌻</span>
+            </h1>
+        </header>
+        
+        <div class="intro">
+            <p>Las flores amarillas simbolizan alegría, amistad y optimismo.
+            Su color vibrante ilumina cualquier espacio y transmite energía positiva. 
+            Con esto quiero que tratar de ser esa flor amarilla que ilumine tu dia y que trate de transmitirte siempre 
+            buenas vibras
+            </p>
+        </div>
+        
+        <div class="flower-field">
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">🌼</div>
+                        <h3 class="flower-title">Margarita</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Margarita</h3>
+                        <p class="flower-text">
+                            Mi nombre completo es Criss Sebastian
+                            mi apellido ya te lo dire mas adelante, bueno si es que te interesa
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">🌻</div>
+                        <h3 class="flower-title">Girasol</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Girasol</h3>
+                        <p class="flower-text">
+                            Me gusta jugar ajedrez, mobile legends y bueno Roblox donde te conoci
+                            soy un amante de la musica, de cualquier tipo no tengo preferencias siempre y cuando pueda disfrutar,
+                            ann y tambien me gusta el anime, mis animes favoritos son GOLDEN BOY y ONE PIECE
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">💐</div>
+                        <h3 class="flower-title">Tulipán</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Tulipán Amarillo</h3>
+                        <p class="flower-text">
+                            Tambien soy de leer libros, mas por el genero de la Novela
+                            pero hay un libro que es mi favorito, que no es de ese genero jejej se llama "EL libro sin fin",
+                            o algo asi ya nunca lo volvi a leer solo se que me marco, y no es por que no quiera leerlo
+                            sino que ya no lo encuentro, lo lei en la biblioteca de mi colegio y ya nunca mas lo encontre
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="quote-section">
+            <p class="quote">"Ojalá el tiempo nos regale instantes,
+para aprendernos despacio,
+para que me muestres tu mundo
+y yo te muestre el mío."</p>
+            <p class="author">Tambien se un poco de poesia</p>
+        </div>
+        
+        <div class="flower-field">
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">🌹</div>
+                        <h3 class="flower-title">Rosa Amarilla</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Rosa Amarilla</h3>
+                        <p class="flower-text">suelo ser un chico que se pierde en su imaginacion, lo cual hace que pierda la nocion del tiempo
+                            pido perdon por eso
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">🌸</div>
+                        <h3 class="flower-title">Primavera</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Primavera</h3>
+                        <p class="flower-text">En fin solo quiero conocerte mejor, conocernos claro si me lo permites
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flower">
+                <div class="flower-inner">
+                    <div class="flower-front">
+                        <div class="flower-icon">🎍</div>
+                        <h3 class="flower-title">Crasa Amarilla</h3>
+                    </div>
+                    <div class="flower-back">
+                        <h3 class="flower-title">Crasa Amarilla</h3>
+                        <p class="flower-text">
+                            ann y me olvidaba, 
+                            Quiero conocerte como se conoce un poema:
+                            verso a verso,
+                            silencio a silencio,
+                            hasta que tu nombre
+                            sea mi manera favorita de decir futuro.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sharing-options">
+            <h2>Comparte esta página</h2>
+            <p>Para que otros puedan ver estas flores amarillas en sus dispositivos:</p>
+            <div>
+                <a href="#" class="share-btn" onclick="sharePage()">Compartir por enlace</a>
+                <a href="data:text/html;charset=utf-8,<html><head><title>Flores Amarillas</title></head><body>Por favor, guarda esta página como archivo HTML y ábrela en tu navegador.</body></html>" download="flores-amarillas.html" class="share-btn">Descargar HTML</a>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Este era mi proyecto, me tome el atrevimiento de didicartelo</p>
+    </footer>
+
+    <script>
+        function sharePage() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Campo de Flores Amarillas',
+                    text: 'Mira esta hermosa página con flores amarillas',
+                    url: window.location.href
+                })
+                .then(() => console.log('Contenido compartido con éxito'))
+                .catch((error) => console.log('Error al compartir:', error));
+            } else {
+                alert('Copia la URL de esta página y compártela manualmente: ' + window.location.href);
+            }
+        }
+        
+        // Para dispositivos móviles, mostrar mensaje de instalación
+        if (/Mobi|Android/i.test(navigator.userAgent)) {
+            document.addEventListener('DOMContentLoaded', function() {
+                alert("Para ver esta página offline, guarda la página en tu dispositivo usando la opción 'Descargar HTML'");
+            });
+        }
+    </script>
+</body>
+</html>
